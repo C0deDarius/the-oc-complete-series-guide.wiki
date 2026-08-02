@@ -149,4 +149,4 @@ Season 4 originally aired from **November 2, 2006** to **February 22, 2007** and
 
 ---
 
-← [Season 3](Season%203.md) | [Home](README.md) →
+← [Season 3](Season%203.md) | [Home](Home) →
