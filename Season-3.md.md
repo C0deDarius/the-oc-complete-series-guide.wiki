@@ -30,13 +30,17 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Episodes
 
-- **3x04 – The Last Waltz**
+- **3x04 – The Perfect Storm**
 
-- **3x05 – The Perfect Storm**
+- **3x05 – The Swells**
+
+- **3x06 – The Anger Management**
+
+- **3x07 – The Game Plan**
 
 ### Notes
 
-- No episode-specific extras.
+- Continues Season 3.
 
 ---
 
@@ -44,13 +48,13 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Episodes
 
-- **3x06 – The Swells**
+- **3x08 – The Disconnect**
 
-- **3x07 – The Anger Management**
+- **3x09 – The Chrismukk-huh?**
 
-- **3x08 – The Game Plan**
+- **3x10 – The Safe Harbor**
 
-- **3x09 – The Disconnect**
+- **3x11 – The Sister Act**
 
 ## Disc Extras
 
@@ -70,17 +74,17 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Episodes
 
-- **3x10 – The Chrismukk-huh?**
+- **3x12 – The Pot Stirrer**
 
-- **3x11 – The Safe Harbor**
+- **3x13 – The Cliffhanger**
 
-- **3x12 – The Sister Act**
+- **3x14 – The Heavy Lifting**
 
-- **3x13 – The Pot Stirrer**
+- **3x15 – The Road Warrior**
 
 ### Notes
 
-- No disc-specific bonus features.
+- Continues Season 3.
 
 ---
 
@@ -88,13 +92,13 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Episodes
 
-- **3x14 – The Cliffhanger**
-
-- **3x15 – The Heavy Lifting**
-
-- **3x16 – The Road Warrior**
+- **3x16 – The Secrets and Lies**
 
 - **3x17 – The Journey**
+
+- **3x18 – The Undertow**
+
+- **3x19 – The Secrets and Lies** *(Verify episode title)*
 
 ## Disc Extras
 
@@ -104,7 +108,7 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ### Notes
 
-- Includes "The Gringos" featurette.
+- Includes **The Gringos** featurette.
 
 ---
 
@@ -112,13 +116,13 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Episodes
 
-- **3x18 – The Undertow**
-
-- **3x19 – The Secrets and Lies**
-
 - **3x20 – The Day After Tomorrow**
 
 - **3x21 – The Dawn Patrol**
+
+- **3x22 – The College Try**
+
+- **3x23 – The Party Favor**
 
 ### Notes
 
@@ -129,10 +133,6 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 # Disc 21
 
 ## Episodes
-
-- **3x22 – The College Try**
-
-- **3x23 – The Party Favor**
 
 - **3x24 – The Man of the Year**
   - Commentary
@@ -182,6 +182,7 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 ## Featurettes
 
 - Making of **"The Subways"** Music Video
+
 - The Gringos
 
 ## Interactive Features
