@@ -188,4 +188,4 @@ Season 2 originally aired from **November 4, 2004** to **May 19, 2005** and cons
 
 ---
 
-← [[Season 1]] | [[Home]] | [[Season 3]] →
+← [Season 1](Season%201.md) | [Home](README.md) | [Season 3](Season%203.md) →
