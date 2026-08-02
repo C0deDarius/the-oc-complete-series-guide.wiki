@@ -195,4 +195,4 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ---
 
-← [Season 2](Season%202.md) | [Home](README.md) | [Season 4](Season%204.md) →
+← [Season 2](Season%202.md) | [Home](Home) | [Season 4](Season%204.md) →
