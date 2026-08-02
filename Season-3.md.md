@@ -142,13 +142,6 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
   - **The Undertow**
     - Josh Schwartz & J.J. Philbin
 
-**Complete Series Exclusive**
-- Runtime: **24:37**
-- Covers:
-  - **The Game Plan**
-    - Josh Schwartz & Bob DeLaurentis
-  - **The Sister Act**
-    - Josh Schwartz & Stephanie Savage
 
 ### Notes
 
@@ -161,6 +154,14 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 ## Disc Extras
 
 ### Deleted / Unaired Scenes
+
+**Complete Series Exclusive**
+- Runtime: **24:37**
+- Covers:
+  - **The Game Plan**
+    - Josh Schwartz & Bob DeLaurentis
+  - **The Sister Act**
+    - Josh Schwartz & Stephanie Savage
 
 - Runtime: **15:59**
 - Introduced by Stephanie Savage.
