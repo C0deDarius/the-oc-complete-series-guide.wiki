@@ -58,15 +58,13 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Disc Extras
 
-### Featurette
+### Making of "The Subways" Music Video
 
-- Making of **"The Subways"** Music Video
-  - Runtime: 2:57
+- Runtime: **2:57**
 
 ### Notes
 
-- Includes a behind-the-scenes featurette documenting the production of The Subways music video.
-- Featurette is presented in 4:3.
+- Behind-the-scenes look at the production of The Subways music video.
 
 ---
 
@@ -98,13 +96,11 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 - **3x18 – The Undertow**
 
-- **3x19 – The Secrets and Lies** *(Verify episode title)*
+- **3x19 – The Secrets and Lies**
 
 ## Disc Extras
 
-### Featurette
-
-- The Gringos
+### The Gringos
 
 ### Notes
 
@@ -152,16 +148,13 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Disc Extras
 
-### Interactive Feature
+### Pass the Remote
 
-- Pass the Remote
-  - Josh Schwartz
-  - Stephanie Savage
-  - Leila Gerstein
+- Josh Schwartz
+- Stephanie Savage
+- Leila Gerstein
 
-### Deleted / Unaired Scenes
-
-- Introduced by Stephanie Savage
+### Season 3 Unaired Scenes
 
 ### Notes
 
@@ -181,7 +174,7 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Featurettes
 
-- Making of **"The Subways"** Music Video
+- Making of "The Subways" Music Video — **2:57**
 
 - The Gringos
 
@@ -191,8 +184,8 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Deleted / Unaired Scenes
 
-- Season 3 Unaired Scenes (Disc 22)
+- Season 3 Unaired Scenes
 
 ---
 
-← [Season 2](Season%202.md) | [Home](Home) | [Season 4](Season%204.md) →
+← [Season 2](Season%202.md) | [Home](README.md) | [Season 4](Season%204.md) →
