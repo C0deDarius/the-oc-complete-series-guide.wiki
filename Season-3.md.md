@@ -4,9 +4,9 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Season Overview
 
-| Episodes | Discs | Commentaries | Featurettes | Interactive Features | Deleted / Unaired Scenes |
-|----------:|------:|-------------:|------------:|---------------------:|-------------------------:|
-| 25 | 8 | 1 | 2 | 1 | 1 Collection |
+| Episodes | Discs | Commentaries | Featurettes | Interactive Features | Gag Reel | Deleted / Unaired Scenes |
+|----------:|------:|-------------:|------------:|---------------------:|----------:|-------------------------:|
+| 25 | 8 | 1 | 4 | 1 | 1 | 6 |
 
 ---
 
@@ -58,9 +58,9 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Disc Extras
 
-### Making of "The Subways" Music Video
+### Making of "The Subways"
 
-- Runtime: **2:57**
+- Runtime: **2:56**
 
 ### Notes
 
@@ -96,11 +96,13 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 - **3x18 – The Undertow**
 
-- **3x19 – The Secrets and Lies**
+- **3x19 – The Secrets We Keep**
 
 ## Disc Extras
 
 ### The Gringos
+
+*(Runtime unverified.)*
 
 ### Notes
 
@@ -148,18 +150,47 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Disc Extras
 
+### What's in a Name?
+- Runtime: **13:48**
+
+### From Script to Screen: The Party Favor
+- Runtime: **16:14**
+
+### Gags and Goofs
+- Runtime: **11:14**
+
 ### Pass the Remote
 
-- Josh Schwartz
-- Stephanie Savage
-- Leila Gerstein
+**Part 1**
+- Runtime: **19:28**
+- **The Pot Stirrer**
+  - Josh Schwartz & John Stephens
+- **The Undertow**
+  - Josh Schwartz & J.J. Philbin
 
-### Season 3 Unaired Scenes
+**Part 2 (Complete Series Exclusive)**
+- Runtime: **24:37**
+- **The Game Plan**
+  - Josh Schwartz & Bob DeLaurentis
+- **The Sister Act**
+  - Josh Schwartz & Stephanie Savage
+
+### Deleted / Unaired Scenes
+
+- Introduced by Stephanie Savage
+- Includes deleted scenes from:
+  - The End of Innocence
+  - The Anger Management
+  - The Sister Act
+  - The Pot Stirrer
+  - The Heavy Lifting
+  - The Road Warrior
 
 ### Notes
 
 - Dedicated Season 3 bonus disc.
-- Contains the season's interactive features and deleted material.
+- Includes all bonus features from the original Season 3 DVD release.
+- Adds two Complete Series exclusive **Pass the Remote** segments.
 
 ---
 
@@ -174,17 +205,35 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Featurettes
 
-- Making of "The Subways" Music Video — **2:57**
-
-- The Gringos
+- Making of "The Subways" — **2:56**
+- What's in a Name? — **13:48**
+- From Script to Screen: The Party Favor — **16:14**
+- The Gringos *(Runtime unverified.)*
 
 ## Interactive Features
 
-- Pass the Remote
+### Pass the Remote
+
+**Part 1** — **19:28**
+- The Pot Stirrer
+- The Undertow
+
+**Part 2 (Complete Series Exclusive)** — **24:37**
+- The Game Plan
+- The Sister Act
+
+## Gag Reel
+
+- Gags and Goofs — **11:14**
 
 ## Deleted / Unaired Scenes
 
-- Season 3 Unaired Scenes
+- The End of Innocence
+- The Anger Management
+- The Sister Act
+- The Pot Stirrer
+- The Heavy Lifting
+- The Road Warrior
 
 ---
 
