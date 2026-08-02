@@ -4,9 +4,9 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Season Overview
 
-| Episodes | Discs | Commentaries | Featurettes | Interactive Features | Gag Reel | Deleted / Unaired Scenes |
+| Episodes | Discs | Commentaries | Featurettes | Interactive Features | Gag Reel | Deleted Scene Collection |
 |----------:|------:|-------------:|------------:|---------------------:|----------:|-------------------------:|
-| 25 | 8 | 1 | 4 | 1 | 1 | 6 |
+| 25 | 8 | 1 | 3 | 1 | 1 | 1 |
 
 ---
 
@@ -15,9 +15,7 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 ## Episodes
 
 - **3x01 – The End of Innocence**
-
 - **3x02 – The Shape of Things to Come**
-
 - **3x03 – The Last Waltz**
 
 ### Notes
@@ -31,11 +29,8 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 ## Episodes
 
 - **3x04 – The Perfect Storm**
-
 - **3x05 – The Swells**
-
 - **3x06 – The Anger Management**
-
 - **3x07 – The Game Plan**
 
 ### Notes
@@ -49,11 +44,8 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 ## Episodes
 
 - **3x08 – The Disconnect**
-
 - **3x09 – The Chrismukk-huh?**
-
 - **3x10 – The Safe Harbor**
-
 - **3x11 – The Sister Act**
 
 ## Disc Extras
@@ -73,11 +65,8 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 ## Episodes
 
 - **3x12 – The Pot Stirrer**
-
 - **3x13 – The Cliffhanger**
-
 - **3x14 – The Heavy Lifting**
-
 - **3x15 – The Road Warrior**
 
 ### Notes
@@ -90,23 +79,19 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Episodes
 
-- **3x16 – The Secrets and Lies**
-
 - **3x17 – The Journey**
-
 - **3x18 – The Undertow**
-
 - **3x19 – The Secrets We Keep**
 
 ## Disc Extras
 
-### The Gringos
+### What's in a Name?
 
-*(Runtime unverified.)*
+- Runtime: **13:48**
 
 ### Notes
 
-- Includes **The Gringos** featurette.
+- Explores the origins of many character names used throughout the series.
 
 ---
 
@@ -115,11 +100,8 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 ## Episodes
 
 - **3x20 – The Day After Tomorrow**
-
 - **3x21 – The Dawn Patrol**
-
 - **3x22 – The College Try**
-
 - **3x23 – The Party Favor**
 
 ### Notes
@@ -140,6 +122,34 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 - **3x25 – The Graduates**
 
+## Disc Extras
+
+### From Script to Screen: The Party Favor
+
+- Runtime: **16:14**
+
+### Gags and Goofs
+
+- Runtime: **11:14**
+
+### Pass the Remote
+
+**Original Feature**
+- Runtime: **19:28**
+- Covers:
+  - **The Pot Stirrer**
+    - Josh Schwartz & John Stephens
+  - **The Undertow**
+    - Josh Schwartz & J.J. Philbin
+
+**Complete Series Exclusive**
+- Runtime: **24:37**
+- Covers:
+  - **The Game Plan**
+    - Josh Schwartz & Bob DeLaurentis
+  - **The Sister Act**
+    - Josh Schwartz & Stephanie Savage
+
 ### Notes
 
 - Includes the Season 3 finale commentary.
@@ -150,34 +160,10 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Disc Extras
 
-### What's in a Name?
-- Runtime: **13:48**
-
-### From Script to Screen: The Party Favor
-- Runtime: **16:14**
-
-### Gags and Goofs
-- Runtime: **11:14**
-
-### Pass the Remote
-
-**Part 1**
-- Runtime: **19:28**
-- **The Pot Stirrer**
-  - Josh Schwartz & John Stephens
-- **The Undertow**
-  - Josh Schwartz & J.J. Philbin
-
-**Part 2 (Complete Series Exclusive)**
-- Runtime: **24:37**
-- **The Game Plan**
-  - Josh Schwartz & Bob DeLaurentis
-- **The Sister Act**
-  - Josh Schwartz & Stephanie Savage
-
 ### Deleted / Unaired Scenes
 
-- Introduced by Stephanie Savage
+- Runtime: **15:59**
+- Introduced by Stephanie Savage.
 - Includes deleted scenes from:
   - The End of Innocence
   - The Anger Management
@@ -188,9 +174,7 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ### Notes
 
-- Dedicated Season 3 bonus disc.
-- Includes all bonus features from the original Season 3 DVD release.
-- Adds two Complete Series exclusive **Pass the Remote** segments.
+- Dedicated bonus disc containing Season 3 deleted scenes.
 
 ---
 
@@ -208,17 +192,16 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 - Making of "The Subways" — **2:56**
 - What's in a Name? — **13:48**
 - From Script to Screen: The Party Favor — **16:14**
-- The Gringos *(Runtime unverified.)*
 
 ## Interactive Features
 
 ### Pass the Remote
 
-**Part 1** — **19:28**
+**Original Feature** — **19:28**
 - The Pot Stirrer
 - The Undertow
 
-**Part 2 (Complete Series Exclusive)** — **24:37**
+**Complete Series Exclusive** — **24:37**
 - The Game Plan
 - The Sister Act
 
@@ -226,8 +209,9 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 - Gags and Goofs — **11:14**
 
-## Deleted / Unaired Scenes
+## Deleted Scene Collection
 
+- Runtime: **15:59**
 - The End of Innocence
 - The Anger Management
 - The Sister Act
