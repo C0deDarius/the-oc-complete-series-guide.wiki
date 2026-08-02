@@ -1,20 +1,49 @@
 # The O.C. (2007 Complete Series DVD) Collector's Guide
 
-Welcome to the collector's guide for the 2007 Region 1 Complete Series DVD release of *The O.C.*
+A collector's guide to the 2007 Region 1 Complete Series DVD of *The O.C.*, documenting every disc, episode, commentary, featurette, deleted scene, interactive feature, and bonus extra.
 
-## Seasons
+## About
 
-- Season 1
-- Season 2
-- Season 3
-- Season 4
+This project aims to preserve and document the contents of the 2007 Region 1 *The O.C. Complete Series* DVD release.
 
-## Reference
+Information is compiled from the official episode guide booklet and verified against the DVD menus whenever possible.
 
-- Audio Commentary Index
-- Episode Index
-- Featurette Index
-- Deleted & Unaired Scene Index
-- Music Track Guide Index
-- Atomic County
-- Release History
+This guide includes:
+
+- Disc-by-disc episode listings
+- Audio commentary tracks
+- Music Track Guides
+- Deleted and unaired scenes
+- Featurettes and documentaries
+- Interactive DVD features
+- Atomic County bonus content
+- Bonus disc contents
+
+## Guide
+
+- [Season 1](Season%201.md)
+- [Season 2](Season%202.md)
+- [Season 3](Season%203.md)
+- [Season 4](Season%204.md)
+
+## Indexes
+
+- Commentary Index *(Coming Soon)*
+- Episode Index *(Coming Soon)*
+- Featurette Index *(Coming Soon)*
+- Deleted & Unaired Scene Index *(Coming Soon)*
+- Music Track Guide Index *(Coming Soon)*
+
+## Status
+
+**Current Version:** v0.1
+
+This guide is a work in progress. Information is verified using the official booklet and DVD menus whenever possible.
+
+## Contributing
+
+If you own this release and notice an error or omission, feel free to open an Issue or submit a Pull Request.
+
+---
+
+*This is an unofficial fan-made reference guide. No copyrighted video, audio, or booklet scans are included.*
