@@ -196,4 +196,4 @@ Season 1 originally aired from **August 5, 2003** to **May 5, 2004** and consist
 
 ---
 
-← [[Home]] | [[Season 2]] →
+← [Home](README.md) | [Season 2](Season%202.md) →
