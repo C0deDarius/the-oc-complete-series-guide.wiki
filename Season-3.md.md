@@ -6,7 +6,7 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 | Episodes | Discs | Commentaries | Featurettes | Interactive Features | Gag Reel | Deleted Scene Collection |
 |----------:|------:|-------------:|------------:|---------------------:|----------:|-------------------------:|
-| 25 | 8 | 1 | 3 | 1 | 1 | 1 |
+| 25 | 8 | 1 | 3 | 2 | 1 | 1 |
 
 ---
 
@@ -142,7 +142,6 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
   - **The Undertow**
     - Josh Schwartz & J.J. Philbin
 
-
 ### Notes
 
 - Includes the Season 3 finale commentary.
@@ -153,15 +152,16 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ## Disc Extras
 
-### Deleted / Unaired Scenes
+### Pass the Remote (Complete Series Exclusive)
 
-**Complete Series Exclusive**
 - Runtime: **24:37**
 - Covers:
   - **The Game Plan**
     - Josh Schwartz & Bob DeLaurentis
   - **The Sister Act**
     - Josh Schwartz & Stephanie Savage
+
+### Deleted / Unaired Scenes
 
 - Runtime: **15:59**
 - Introduced by Stephanie Savage.
@@ -175,7 +175,8 @@ Season 3 originally aired from **September 8, 2005** to **May 18, 2006** and con
 
 ### Notes
 
-- Dedicated bonus disc containing Season 3 deleted scenes.
+- Dedicated Season 3 bonus disc.
+- Includes Complete Series exclusive bonus features.
 
 ---
 
