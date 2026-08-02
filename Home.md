@@ -42,6 +42,15 @@ This guide includes:
 
 This guide is a work in progress. Information is verified using the official booklet and DVD menus whenever possible.
 
+Primary Sources
+- 2007 Complete Series DVD booklet
+- DVD menus (verified)
+
+Secondary Sources
+- IGN DVD Review (2007)
+- DVD Talk Review
+- TV Guide announcement
+
 ## Contributing
 
 If you own this release and notice an error or omission, feel free to open an Issue or submit a Pull Request.
