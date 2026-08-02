@@ -4,9 +4,9 @@ Season 2 originally aired from **November 4, 2004** to **May 19, 2005** and cons
 
 ## Season Overview
 
-| Episodes | Discs | Commentaries | Extended Episodes | Deleted / Unaired Scenes | Featurettes | Gag Reel |
+| Episodes | Discs | Commentaries | Extended Episodes | Deleted / Unaired Scenes | Featurettes | Gag Reels |
 |----------:|------:|-------------:|------------------:|-------------------------:|------------:|----------:|
-| 24 | 7 | 2 | 1 | 1 | 2 | 1 |
+| 24 | 7 | 2 | 1 | 1 | 2 | 2 |
 
 ---
 
@@ -63,7 +63,7 @@ Season 2 originally aired from **November 4, 2004** to **May 19, 2005** and cons
 
 ### Notes
 
-- No episode-specific extras.
+- Continues Season 2.
 
 ---
 
@@ -106,7 +106,7 @@ Season 2 originally aired from **November 4, 2004** to **May 19, 2005** and cons
 
 ### Notes
 
-- No episode-specific extras.
+- Continues Season 2.
 
 ---
 
@@ -139,13 +139,19 @@ Season 2 originally aired from **November 4, 2004** to **May 19, 2005** and cons
 
 ### Featurettes
 
-- Beachy Couture
+- **Beachy Couture**
+  - Runtime: **15:25**
 
-- The O.C. Obsess Completely
+- **The O.C. Obsess Completely**
+  - Runtime: **32:44**
 
-### Gag Reel
+### Gag Reels
 
-- Gags & Goofs (Seasons 1 & 2)
+- **Gags & Goofs – Season 1**
+  - Runtime: **9:52**
+
+- **Gags & Goofs – Season 2**
+  - Runtime: **12:40**
 
 ### Notes
 
@@ -178,14 +184,16 @@ Season 2 originally aired from **November 4, 2004** to **May 19, 2005** and cons
 
 ## Featurettes
 
-- Beachy Couture
+- Beachy Couture — **15:25**
 
-- The O.C. Obsess Completely
+- The O.C. Obsess Completely — **32:44**
 
-## Gag Reel
+## Gag Reels
 
-- Gags & Goofs (Seasons 1 & 2)
+- Gags & Goofs – Season 1 — **9:52**
+
+- Gags & Goofs – Season 2 — **12:40**
 
 ---
 
-← [Season 1](Season%201.md) | [Home](Home) | [Season 3](Season%203.md) →
+← [Season 1](Season%201.md) | [Home](README.md) | [Season 3](Season%203.md) →
