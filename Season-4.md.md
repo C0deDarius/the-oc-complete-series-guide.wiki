@@ -4,9 +4,9 @@ Season 4 originally aired from **November 2, 2006** to **February 22, 2007** and
 
 ## Season Overview
 
-| Episodes | Discs | Commentaries | Featurettes | Web Content | Deleted / Unaired Scenes |
-|----------:|------:|-------------:|------------:|------------:|-------------------------:|
-| 16 | 6 | 1 | 3 | 1 | 1 Collection |
+| Episodes | Discs | Commentaries | Featurettes | Web Content | Gag Reel | Deleted / Unaired Scenes |
+|----------:|------:|-------------:|------------:|------------:|----------:|-------------------------:|
+| 16 | 6 | 1 | 3 | 1 | 1 | 2 |
 
 ---
 
@@ -60,7 +60,7 @@ Season 4 originally aired from **November 2, 2006** to **February 22, 2007** and
 
 ### Notes
 
-- No episode-specific extras.
+- Continues Season 4.
 
 ---
 
@@ -89,15 +89,18 @@ Season 4 originally aired from **November 2, 2006** to **February 22, 2007** and
 
 ## Disc Extras
 
+### The Magic That Is Chrismukkah
+
+- Runtime: **16:01**
+
+### Summer Roberts – Beauty Meets Brown
+
+- Runtime: **13:26**
+
 ### Deleted / Unaired Scenes
 
-- Season 4 Unaired Scenes
-
-### Featurettes
-
-- The Magic That Is Chrismukkah
-
-- Summer Roberts – Beauty Meets Brown
+- Runtime: **1:42**
+- Includes two deleted scenes.
 
 ### Notes
 
@@ -109,18 +112,23 @@ Season 4 originally aired from **November 2, 2006** to **February 22, 2007** and
 
 ## Disc Extras
 
-### Featurettes
+### Gag Reel
 
-- Women of The O.C.
+- Runtime: **14:02**
 
-### Web Content
+### Women of The O.C.
 
-- Atomic County Webisodes
+- Runtime: **23:53**
+
+### Atomic County Webisodes
+
+- Runtime: **38:43**
+- Collection of all fourteen *Atomic County* webisodes.
 
 ### Notes
 
 - Final disc of the Complete Series DVD set.
-- Contains the final bonus features.
+- Includes exclusive bonus features created for the Complete Series DVD.
 
 ---
 
@@ -131,22 +139,26 @@ Season 4 originally aired from **November 2, 2006** to **February 22, 2007** and
 - **4x16 – The End's Not Near, It's Here**
   - Josh Schwartz
 
-## Deleted / Unaired Scenes
-
-- Season 4 Unaired Scenes
-
 ## Featurettes
 
-- The Magic That Is Chrismukkah
+- The Magic That Is Chrismukkah — **16:01**
+- Summer Roberts – Beauty Meets Brown — **13:26**
+- Women of The O.C. — **23:53**
 
-- Summer Roberts – Beauty Meets Brown
+## Gag Reel
 
-- Women of The O.C.
+- Gag Reel — **14:02**
 
 ## Web Content
 
-- Atomic County Webisodes
+- Atomic County Webisodes — **38:43**
+  - Includes all fourteen webisodes.
+
+## Deleted / Unaired Scenes
+
+- Deleted / Unaired Scenes — **1:42**
+  - Includes two deleted scenes.
 
 ---
 
-← [Season 3](Season%203.md) | [Home](Home) →
+← [Season 3](Season%203.md) | [Home](README.md)
