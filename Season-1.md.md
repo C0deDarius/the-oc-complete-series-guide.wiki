@@ -1,12 +1,12 @@
 # Season 1
 
-Season 1 originally aired from **August 5, 2003** to **May 5, 2004** and consists of **27 episodes** spread across **7 discs** in the 2007 Complete Series DVD set.
+Season 1 originally aired from **August 5, 2003** to **May 5, 2004** and consists of **27 episodes** spread across **7 discs** (Discs 1–7) in the 2007 Complete Series DVD set.
 
 ## Season Overview
 
 | Episodes | Discs | Commentaries | Music Track Guides | Deleted Scenes | Featurettes |
 |----------:|------:|-------------:|-------------------:|----------------:|------------:|
-| 27 | 7 | 1 | 6 | 4 | 4 |
+| 27 | 7 | 1 | 6 | 6 | 4 |
 
 ---
 
@@ -141,25 +141,34 @@ Season 1 originally aired from **August 5, 2003** to **May 5, 2004** and consist
 
 ## Disc Extras
 
-### Deleted Scenes
-
-- Pilot
-- The Third Wheel
-- The Heartbreak
-- The Telenovela
+### The O.C. Unseen
+- Runtime: **10:51**
+- Includes deleted scenes from:
+  - Pilot
+  - The Debut
+  - The Girlfriend
+  - The Third Wheel
+  - The Heartbreak
+  - The Telenovela
 
 ### Featurettes
 
-- Casting The O.C.
-- The Music of The O.C.
-- Inside the Real O.C.
-- Season 2 Sneak Peek
+- **Casting The O.C.**
+  - Runtime: **15:01**
+
+- **The Music of The O.C.**
+  - Runtime: **10:04**
+
+- **Inside the Real O.C.**
+  - Runtime: **12:12**
+
+- **Season 2 Sneak Peek**
+  - Runtime: **3:32**
 
 ### Notes
 
 - Final disc of Season 1.
 - Contains the complete Season 1 bonus features.
-- Includes a preview of Season 2.
 
 ---
 
@@ -182,18 +191,22 @@ Season 1 originally aired from **August 5, 2003** to **May 5, 2004** and consist
 
 ## Deleted Scenes
 
+### The O.C. Unseen
+- Runtime: **10:51**
 - Pilot
+- The Debut
+- The Girlfriend
 - The Third Wheel
 - The Heartbreak
 - The Telenovela
 
 ## Featurettes
 
-- Casting The O.C.
-- The Music of The O.C.
-- Inside the Real O.C.
-- Season 2 Sneak Peek
+- Casting The O.C. — **15:01**
+- The Music of The O.C. — **10:04**
+- Inside the Real O.C. — **12:12**
+- Season 2 Sneak Peek — **3:32**
 
 ---
 
-← [Home](Home) | [Season 2](Season%202.md) →
+← [Home](README.md) | [Season 2](Season%202.md) →
