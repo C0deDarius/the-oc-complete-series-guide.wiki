@@ -49,3 +49,5 @@ If you own this release and notice an error or omission, feel free to open an Is
 ---
 
 *This is an unofficial fan-made reference guide. No copyrighted video, audio, or booklet scans are included.*
+
+v1.0 – Initial Release
